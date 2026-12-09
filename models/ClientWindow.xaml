@@ -1,0 +1,28 @@
+﻿<Window x:Class="практика24.ClientWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Окно клиента"
+        Height="450"
+        Width="600"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <StackPanel>
+
+            <TextBlock Text="Список доступных книг"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       Margin="0,0,0,20"/>
+
+            <ListBox x:Name="listBooks"
+                     FontSize="16"
+                     Height="320"
+                     Padding="10"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
+    
+    
